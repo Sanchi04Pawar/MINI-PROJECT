@@ -1,1 +1,0 @@
-# Biomtric-Ration-Management-system
